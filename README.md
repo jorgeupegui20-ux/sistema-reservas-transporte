@@ -20,6 +20,36 @@ El dueño atendía cada reserva a mano por teléfono y mensajes, a cualquier hor
 - **Privacidad (Ley 25 de Quebec)**: consentimiento, aviso de chat, exportación y borrado de datos de una persona, y purgas automáticas programadas.
 - **Protección contra bots y abuso** en el formulario web y en los webhooks.
 
+## Capturas
+
+> Datos de demostración: clientes, teléfonos (555) y reservas son inventados, y la marca del cliente se reemplazó por «Transporte Demo». Las conversaciones son ilustrativas del flujo, no transcripciones reales.
+
+**Panel del dueño: reservas próximas**
+
+![Lista de reservas](capturas/01-panel-reservas.png)
+
+**Detalle de una reserva con desglose de precio e impuestos (TPS/TVQ)**
+
+![Detalle de reserva](capturas/02b-detalle-reserva-completo.png)
+
+**Conversaciones atendidas por el asistente (francés y español)**
+
+| | |
+|---|---|
+| ![Conversación en francés](capturas/03-conversacion.png) | ![Conversación en español](capturas/03b-conversacion-es.png) |
+
+![Lista de conversaciones](capturas/06-lista-conversaciones.png)
+
+**Formulario web público: trayecto y precio estimado**
+
+| | |
+|---|---|
+| ![Formulario: trayecto](capturas/04-formulario-web.png) | ![Formulario: precio y día](capturas/04b-formulario-precio.png) |
+
+**Vista en celular**
+
+<img src="capturas/05-movil.png" alt="Panel en celular" width="300">
+
 ## Arquitectura
 
 **Monolito modular** con **arquitectura hexagonal (puertos y adaptadores)**, desplegado como funciones *serverless*.
