@@ -4,7 +4,7 @@
 >
 > *English summary below.*
 
-Sistema en producción para una empresa de transporte de pasajeros en Quebec, Canadá. Los clientes reservan traslados escribiendo por **WhatsApp o SMS** en francés, inglés o español. Un asistente con IA entiende el pedido, calcula el precio con la distancia real y crea la reserva. El dueño la aprueba o la rechaza desde un **panel web**.
+Sistema en producción para una empresa de transporte de pasajeros en Quebec, Canadá. Los clientes reservan traslados escribiendo por **WhatsApp o SMS** en francés, inglés o español. Un asistente con IA entiende el pedido, calcula el precio con la distancia real y crea la reserva. Las reservas con anticipación se confirman solas; las de último momento esperan la aprobación del dueño desde un **panel web** o Telegram.
 
 ## El problema
 
@@ -107,7 +107,7 @@ Diseñé y construí el sistema de punta a punta: levantamiento de requisitos co
 
 ## English summary
 
-Production booking system for a passenger transportation company in Quebec, Canada. Customers book rides by chatting over **WhatsApp or SMS** in French, English or Spanish. An AI assistant understands the request, quotes a price from real driving distance and creates the booking. The owner approves or rejects it from a **web dashboard**.
+Production booking system for a passenger transportation company in Quebec, Canada. Customers book rides by chatting over **WhatsApp or SMS** in French, English or Spanish. An AI assistant understands the request, quotes a price from real driving distance and creates the booking. Advance bookings are confirmed automatically; last-minute ones wait for the owner's approval from a **web dashboard** or Telegram.
 
 - **Architecture:** modular monolith with hexagonal architecture (ports & adapters), deployed serverless on Vercel.
 - **Stack:** TypeScript, Next.js 16, React 19, PostgreSQL (Neon), Twilio, OpenAI, Google Maps and Calendar, Vitest, Playwright, GitHub Actions.
